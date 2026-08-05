@@ -1,3 +1,2 @@
-<<<<<<< HEAD
-Hellow world
->>>>>>> feature/add-task
+Hello world
+
