@@ -1,3 +1,1 @@
-<<<<<<< HEAD
-Hellow world
->>>>>>> feature/add-task
+this is new updated file
